@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryNote_Stubborn
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "\xD4ng \u1EA5y b\u01B0\u1EDBng l\u1EAFm"
+  body: "N\u1EBFu m\u1ED9t ng\xE0y b\xE0 kh\xF4ng c\xF2n \u1EDF \u0111\xE2y, \xF4ng \u1EA5y s\u1EBD kh\xF4ng tr\u1ED3ng n\u1EEFa \u0111\xE2u. \xD4ng \u1EA5y b\u01B0\u1EDBng l\u1EAFm. Nh\u01B0ng n\u1EBFu c\xF3 ai \u0111\xF3 ch\u1ECBu ng\u1ED3i xu\u1ED1ng c\u1EA1nh \xF4ng \u1EA5y, \xF4ng \u1EA5y s\u1EBD l\u1EA1i c\u1EA7m cu\u1ED1c th\xF4i. \xD4ng \u1EA5y ch\u01B0a bao gi\u1EDD tr\u1ED3ng \u0111\u01B0\u1EE3c hoa m\u1ED9t m\xECnh. B\xE0 c\u0169ng v\u1EADy."
+  foundAt: "T\xFAi h\u1EA1t bu\u1ED9c d\u01B0\u1EDBi g\u1EA7m gh\u1EBF \u0111\xF4i"

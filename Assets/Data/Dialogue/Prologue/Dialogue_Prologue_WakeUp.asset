@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Prologue_WakeUp
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "M\u1EDF \u0111\u1EA7u, ngay sau tranh th\xE0nh ph\u1ED1 m\u01B0a"
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 4
+      text: "L\u1EA1i m\u01B0a n\u1EEFa r\u1ED3i."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Ba tu\u1EA7n r\u1ED3i... M\xECnh v\u1EABn ch\u01B0a quen v\u1EDBi vi\u1EC7c kh\xF4ng c\xF2n th\u01B0 c\u1EE7a b\xE0."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []

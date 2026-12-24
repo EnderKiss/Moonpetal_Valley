@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Bed2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "Lu\u1ED1ng cu\u1ED1i c\xF9ng"
+    requiredFlags:
+    - q1_met_gardener
+    - q1_bed_0
+    - q1_bed_1
+    forbiddenFlags:
+    - q1_bed_2
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>V\u1EAFt tr\xEAn c\u1ECDc tre cu\u1ED1i lu\u1ED1ng l\xE0 m\u1ED9t \u0111\xF4i g\u0103ng tay v\u1EA3i, v\xE1 ch\u1EB1ng v\xE1 \u0111\u1EE5p, ng\xF3n c\xE1i b\xEAn ph\u1EA3i th\u1EE7ng m\u1ED9t l\u1ED7.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\u0110\xF4i \u1EA5y \xF4ng v\xE1. B\xE0 \u1EA5y \u0111eo th\xEAm m\u01B0\u1EDDi n\u0103m, ch\u1EC9 \u0111\u1EC3 tr\xEAu tay ngh\u1EC1 c\u1EE7a \xF4ng."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen ph\u1EE7i \u0111\u1EA5t, \u0111\u1EB7t \u0111\xF4i g\u0103ng l\xEAn b\u1EADc th\u1EC1m.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Ba lu\u1ED1ng \u0111\xE3 s\u1EA1ch c\u1ECF. \xD4ng c\u1EE5 b\u01B0\u1EDBc xu\u1ED1ng kh\u1ECFi b\u1EADc th\u1EC1m, l\u1EA7n \u0111\u1EA7u ti\xEAn, v\xE0 \u0111\u1EE9ng nh\xECn r\u1EA5t l\xE2u.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE0 \u1EA5y c\xF2n c\xE1i t\u1EADt g\u1EEDi h\u1EA1t gi\u1ED1ng kh\u1EAFp l\xE0ng, m\u1ED7i ng\u01B0\u1EDDi quen m\u1ED9t t\xFAi. B\u1EA3o l\xE0 \u0111\u1EC3 d\xE0nh cho m\xF9a sau."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Ti\u1EC7m b\xE1nh ch\u1EAFc c\xF2n gi\u1EEF. Ch\xE1u h\u1ECFi th\u1EED xem."
+    flagsToSet:
+    - q1_bed_2
+    - q1_weeds_given
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "D\u1ECDn lu\u1ED1ng"
+    requiredFlags:
+    - q1_met_gardener
+    forbiddenFlags:
+    - q1_bed_2
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>V\u1EAFt tr\xEAn c\u1ECDc tre cu\u1ED1i lu\u1ED1ng l\xE0 m\u1ED9t \u0111\xF4i g\u0103ng tay v\u1EA3i, v\xE1 ch\u1EB1ng v\xE1 \u0111\u1EE5p, ng\xF3n c\xE1i b\xEAn ph\u1EA3i th\u1EE7ng m\u1ED9t l\u1ED7.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\u0110\xF4i \u1EA5y \xF4ng v\xE1. B\xE0 \u1EA5y \u0111eo th\xEAm m\u01B0\u1EDDi n\u0103m, ch\u1EC9 \u0111\u1EC3 tr\xEAu tay ngh\u1EC1 c\u1EE7a \xF4ng."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen ph\u1EE7i \u0111\u1EA5t, \u0111\u1EB7t \u0111\xF4i g\u0103ng l\xEAn b\u1EADc th\u1EC1m.</i>"
+    flagsToSet:
+    - q1_bed_2
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>C\u1ECF d\u1EA1i m\u1ECDc cao ngang g\u1ED1i, che k\xEDn c\u1EA3 lu\u1ED1ng \u0111\u1EA5t.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

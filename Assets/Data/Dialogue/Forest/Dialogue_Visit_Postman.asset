@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Visit_Postman
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "L\u1EC5 Trao H\u1EA1t \u1EDF nh\xE0 k\xEDnh"
+    requiredFlags:
+    - tree_revived
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "B\xE1c \u0111\u01B0a th\u01B0"
+      expression: 0
+      text: "N\u0103m nay b\xE1c \u0111\u01B0a th\u01B0 m\u1EDDi d\u1EF1 l\u1EC5 cho c\u1EA3 thung l\u0169ng. L\xE2u l\u1EAFm m\u1EDBi vui th\u1EBF n\xE0y."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "B\xE1c \u0111\u01B0a th\u01B0"
+      expression: 0
+      text: "Th\u01B0 m\u1EDDi b\xE1c \u0111\u01B0a t\u1EADn tay t\u1EEBng nh\xE0, kh\xF4ng s\xF3t nh\xE0 n\xE0o. T\xFAi th\u01B0 c\u1EE7a b\xE1c h\xF4m nay r\u1ED7ng kh\xF4ng. L\u1EA7n \u0111\u1EA7u ti\xEAn \u0111\u1EA5y."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

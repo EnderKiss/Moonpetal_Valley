@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_AncientFlower
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "M\u1ECDi ng\u01B0\u1EDDi \u0111ang \u0111\u1EBFn"
+    requiredFlags:
+    - q3_everyone_coming
+    forbiddenFlags:
+    - q3_gathered
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "M\u1ECDi ng\u01B0\u1EDDi \u0111\u1EBFn r\u1ED3i. M\xECnh nghe th\u1EA5y ti\u1EBFng b\u01B0\u1EDBc ch\xE2n."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "M\u1ECDi ng\u01B0\u1EDDi \u0111\xE3 \u0111\u1EBFn"
+    requiredFlags:
+    - q3_gathered
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "M\u1ECDi ng\u01B0\u1EDDi \u0111\u1EC1u \u1EDF \u0111\xE2y r\u1ED3i. M\xECnh c\xF9ng ch\u0103m hoa nh\xE9."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "C\u1EA7n g\u1ECDi m\u1ECDi ng\u01B0\u1EDDi"
+    requiredFlags:
+    - q3_need_everyone
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Ph\u1EA3i g\u1ECDi c\u1EA3 thung l\u0169ng. M\xECnh kh\xF4ng g\xF5 h\u1EBFt c\u1EEDa t\u1EEBng nh\xE0 \u0111\u01B0\u1EE3c, nh\u01B0ng c\xF3 m\u1ED9t ng\u01B0\u1EDDi l\xE0m vi\u1EC7c \u0111\xF3 c\u1EA3 \u0111\u1EDDi."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\u1EBFn b\xEAn b\xF4ng hoa c\u1ED5"
+    requiredFlags:
+    - q3_murals
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 2
+      text: "Hoa nu\xF4i C\xE2y \xC1nh Tr\u0103ng... v\xE0 hoa ch\u1EC9 n\u1EDF khi nhi\u1EC1u ng\u01B0\u1EDDi c\xF9ng ch\u0103m."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "L\u1EC5 Trao H\u1EA1t kh\xF4ng ch\u1EC9 l\xE0 m\u1ED9t l\u1EC5 h\u1ED9i. N\xF3 gi\u1EEF cho c\u1EA3 thung l\u0169ng n\xE0y s\u1ED1ng. C\xF2n ng\u01B0\u1EDDi l\u1EA1 tr\xEAn b\u1EE9c tranh cu\u1ED1i... l\xE0 ai nh\u1EC9?"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>D\u01B0\u1EDBi g\u1ED1c C\xE2y \xC1nh Tr\u0103ng l\xE0 m\u1ED9t b\xF4ng Moonpetal to g\u1EA7n b\u1EB1ng Elowen. C\xE1nh hoa \u0111\xE3 ng\u1EA3 m\xE0u r\u01A1m, c\xFAi r\u1EA1p xu\u1ED1ng \u0111\u1EA5t.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\u0110\xE2y l\xE0 b\xF4ng Moonpetal c\u1ED5 nh\u1EA5t thung l\u0169ng. V\xE0 c\xF3 l\u1EBD l\xE0 b\xF4ng cu\u1ED1i c\xF9ng.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 4
+      text: "M\xECnh c\xF3 th\u1EC3 t\u01B0\u1EDBi n\u01B0\u1EDBc, vun \u0111\u1EA5t... nh\u01B0ng m\xECnh bi\u1EBFt n\xF3 s\u1EBD kh\xF4ng n\u1EDF cho m\u1ED9t ng\u01B0\u1EDDi."
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "N\xF3 c\u1EA7n nhi\u1EC1u ng\u01B0\u1EDDi l\u1EAFm. Nhi\u1EC1u h\u01A1n b\u1EA5t c\u1EE9 l\u1EA7n n\xE0o."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 1
+      text: "V\u1EADy th\xEC m\xECnh \u0111i g\u1ECDi. T\u1EA5t c\u1EA3 nh\u1EEFng ai m\xECnh t\u1EEBng g\u1EB7p."
+    flagsToSet:
+    - q3_need_everyone
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t b\xF4ng Moonpetal kh\u1ED5ng l\u1ED3, g\u1EA7n nh\u01B0 \u0111\xE3 t\xE0n. Quanh \u0111\xE2y c\xF2n m\u1EA5y phi\u1EBFn \u0111\xE1 c\xF3 kh\u1EAFc h\xECnh.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

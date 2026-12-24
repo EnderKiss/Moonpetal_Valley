@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 754f7007c4df59a4a82b8a18154db30f, type: 3}
+  m_Name: LampHalfEast
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 
+  displayName: "N\u1EEDa chi\u1EBFc \u0111\xE8n (b\u1EDD \u0110\xF4ng)"
+  description: "N\u1EEDa khung \u0111\xE8n l\u1ED3ng b\u1EB1ng g\u1ED7, cong v\xEAnh v\xEC b\xE3o, \u0111\u01B0\u1EE3c b\u1ECDc c\u1EA9n th\u1EADn trong t\u1EA5m v\u1EA3i d\u1EA7u."
+  icon: {fileID: 21300000, guid: 44525e466de273e48823e513f932c061, type: 3}
+  category: 3

@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_SeedBox
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "Trang nh\u1EADt k\xFD cu\u1ED1i c\xF9ng"
+    requiredFlags:
+    - ending_spring
+    forbiddenFlags:
+    - game_end
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen nh\u1EA5c chi\u1EBFc h\u1ED9p g\u1ED7 nh\u1ECF l\xEAn. B\xEAn d\u01B0\u1EDBi l\xE0 m\u1ED9t trang gi\u1EA5y g\u1EA5p l\xE0m t\u01B0, n\xE9t ch\u1EEF nghi\xEAng quen thu\u1ED9c.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i><i>Ch\xE1u y\xEAu. H\u01A1n n\u0103m m\u01B0\u01A1i n\u0103m tr\u01B0\u1EDBc, b\xE0 c\u0169ng \u0111\u1EBFn thung l\u0169ng n\xE0y v\u1EDBi m\u1ED9t chi\u1EBFc t\xFAi v\xE0 m\u1ED9t n\u1EAFm h\u1EA1t, gi\u1ED1ng h\u1EC7t ch\xE1u b\xE2y gi\u1EDD.</i></i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i><i>Ng\u01B0\u1EDDi Gi\u1EEF V\u01B0\u1EDDn tr\u01B0\u1EDBc b\xE0 kh\xF4ng n\xF3i cho b\xE0 bi\u1EBFt \u0111i\u1EC1u g\xEC c\u1EA3. \xD4ng \u1EA5y \u0111\u1EC3 b\xE0 t\u1EF1 \u0111i g\u1EB7p t\u1EEBng ng\u01B0\u1EDDi.</i></i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i><i>B\xE0 c\xF3 th\u1EC3 d\u1EB7n m\u1ECDi ng\u01B0\u1EDDi h\xE3y c\xF9ng nhau tr\u1ED3ng hoa. Nh\u01B0ng thung l\u0169ng c\u1EA7n ng\u01B0\u1EDDi ta th\u1EADt l\xF2ng mu\u1ED1n \u1EDF b\xEAn nhau, v\xE0 \u0111i\u1EC1u \u0111\xF3 kh\xF4ng ai ra l\u1EC7nh \u0111\u01B0\u1EE3c.</i></i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i><i>B\xE0 kh\xF4ng \u0111\u1EC3 l\u1EA1i nh\xE0 k\xEDnh \u0111\u1EC3 ch\xE1u c\u1EE9u thung l\u0169ng m\u1ED9t m\xECnh. B\xE0 \u0111\u1EC3 l\u1EA1i n\xF3 \u0111\u1EC3 ch\xE1u \u0111\u01B0a m\u1ECDi ng\u01B0\u1EDDi quay v\u1EC1 v\u1EDBi nhau.</i></i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 3
+      text: "Ng\u01B0\u1EDDi l\u1EA1 tr\xEAn b\u1EE9c tranh \u0111\xE1... l\xE0 b\xE0."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen \u0111\u1EB7t v\xE0o h\u1ED9p m\u1ED9t n\u1EAFm h\u1EA1t m\u1EDBi t\u1EEB C\xE2y \xC1nh Tr\u0103ng, \u0111\xF3ng n\u1EAFp l\u1EA1i, r\u1ED3i \u0111\u1EB7t n\xF3 v\u1EC1 ch\u1ED7 c\u0169 tr\xEAn k\u1EC7.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\u0110\xE2u \u0111\xF3 trong thung l\u0169ng, m\u1ED9t ng\xE0y n\xE0o \u0111\xF3, s\u1EBD l\u1EA1i c\xF3 m\u1ED9t ng\u01B0\u1EDDi l\u1EA1 \u0111\u1EBFn.</i>"
+    flagsToSet:
+    - diary:DiaryPage_Last
+    - game_end
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Sau trang cu\u1ED1i"
+    requiredFlags:
+    - game_end
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Chi\u1EBFc h\u1ED9p g\u1ED7 nh\u1ECF \u0111\u1EF1ng \u0111\u1EA7y h\u1EA1t gi\u1ED1ng m\u1EDBi, \u0111ang ch\u1EDD ng\u01B0\u1EDDi ti\u1EBFp theo.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "T\xECm th\u1EA5y h\u1EA1t gi\u1ED1ng"
+    requiredFlags: []
+    forbiddenFlags:
+    - gh_seed
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Tr\xEAn k\u1EC7 cao nh\u1EA5t c\xF3 m\u1ED9t chi\u1EBFc h\u1ED9p g\u1ED7 nh\u1ECF. B\xEAn trong, n\u1EB1m tr\xEAn l\u1EDBp v\u1EA3i lanh, l\xE0 m\u1ED9t h\u1EA1t gi\u1ED1ng to b\u1EB1ng \u0111\u1EA7u ng\xF3n tay c\xE1i.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>N\xF3 ph\xE1t ra m\u1ED9t th\u1EE9 \xE1nh s\xE1ng r\u1EA5t y\u1EBFu, xanh b\u1EA1c, nh\u01B0 \xE1nh tr\u0103ng ph\u1EA3n chi\u1EBFu d\u01B0\u1EDBi \u0111\xE1y gi\u1EBFng.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 2
+      text: "H\u1EA1t gi\u1ED1ng... ph\xE1t s\xE1ng?"
+    flagsToSet:
+    - gh_seed
+    itemsToTake: []
+    itemsToGive:
+    - item: {fileID: 11400000, guid: bbf3a440d45026f438132e71c90f46a4, type: 2}
+      amount: 1
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Chi\u1EBFc h\u1ED9p g\u1ED7 nh\u1ECF gi\u1EDD \u0111\xE3 tr\u1ED1ng, ch\u1EC9 c\xF2n l\u1EDBp v\u1EA3i lanh.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

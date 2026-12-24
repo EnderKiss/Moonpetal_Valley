@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95019da55a20e8c449c23806e29372d2, type: 3}
+  m_Name: Elowen_Portraits
+  m_EditorClassIdentifier: Assembly-CSharp::PortraitSet
+  characterId: elowen
+  displayName: Elowen
+  portraits:
+  - expression: 0
+    sprite: {fileID: 21300000, guid: f9ae335041a8edf4b8f58667e2b58fb0, type: 3}
+  - expression: 1
+    sprite: {fileID: 21300000, guid: 23d7657e20ae3d247b7956e973190323, type: 3}
+  - expression: 2
+    sprite: {fileID: 21300000, guid: f0d9cd905d068bd48bab305205317504, type: 3}
+  - expression: 3
+    sprite: {fileID: 21300000, guid: 4fdbffb08691fc74d8fd4560dfcd69db, type: 3}
+  - expression: 4
+    sprite: {fileID: 21300000, guid: ad78a4adfd234c14bb4d710f795407cf, type: 3}

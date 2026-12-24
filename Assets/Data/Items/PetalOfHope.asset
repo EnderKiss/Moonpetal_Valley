@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 754f7007c4df59a4a82b8a18154db30f, type: 3}
+  m_Name: PetalOfHope
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 
+  displayName: "C\xE1nh Hoa Hy V\u1ECDng"
+  description: "M\u1ED9t c\xE1nh hoa trong su\u1ED1t nh\u01B0 pha l\xEA, \u1EA5m \xE1p nh\u01B0 m\u1ED9t h\u01A1i th\u1EDF."
+  icon: {fileID: 21300000, guid: f80515fd50e01e44983178ade5610fc2, type: 3}
+  category: 2

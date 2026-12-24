@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3491bdd7e686df46bf3eadf9e1fabce, type: 3}
+  m_Name: Quest_Side_Cat
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  id: sq_cat
+  title: "M\u01B0\u1EDBp v\xE0 m\xF9i c\xE1"
+  summary: "Con m\xE8o M\u01B0\u1EDBp c\u1EE7a Cu T\xED tr\xE8o l\xEAn m\xE1i nh\xE0 \u0111\u01B0\u1EE3c, nh\u01B0ng kh\xF4ng ch\u1ECBu xu\u1ED1ng."
+  startFlag: sq_cat_start
+  steps:
+  - description: "M\xE1i nh\xE0 cao qu\xE1, ph\u1EA3i c\xF3 thang. Thang nh\xE0 Cu T\xED h\xF4m nay kh\xF4ng th\u1EA5y \u0111\xE2u. Ai m\u01B0\u1EE3n r\u1ED3i nh\u1EC9?"
+    kind: 1
+    completionFlag: picked:valley_cat_ladder
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "D\u1EF1ng thang v\xE0o ch\xE1i c\u1EE7i b\xEAn h\xF4ng nh\xE0 Cu T\xED."
+    kind: 6
+    completionFlag: sq_cat_ladder_placed
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "Thang d\u1EF1ng r\u1ED3i. Tr\xE8o l\xEAn \u0111\xF3n M\u01B0\u1EDBp."
+    kind: 6
+    completionFlag: sq_cat_tried_ladder
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "L\u1EA1i g\u1EA7n l\xE0 M\u01B0\u1EDBp ch\u1EA1y ra m\xE9p m\xE1i. Cu T\xED ch\u1EAFc bi\u1EBFt M\u01B0\u1EDBp th\xEDch g\xEC."
+    kind: 0
+    completionFlag: sq_cat_asked_kid
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "M\u01B0\u1EDBp ch\u1EC9 xu\u1ED1ng khi ng\u1EEDi th\u1EA5y m\xF9i c\xE1 n\u01B0\u1EDBng. Trong l\xE0ng ai c\xF3 c\xE1, ai c\xF3 l\xF2?"
+    kind: 1
+    completionFlag: sq_cat_fish_grilled
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "\u0110\u1EB7t \u0111\u0129a c\xE1 n\u01B0\u1EDBng d\u01B0\u1EDBi ch\xE2n thang, r\u1ED3i l\xF9i ra ch\u1EDD."
+    kind: 6
+    completionFlag: sq_cat_done
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  rewardFlags: []
+  rewardItems: []
+  rewardDiaryPages: []

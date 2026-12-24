@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryPage_WenLetter
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "Th\u01B0 c\u1EE7a b\xE0"
+  body: "Wen c\u1EE7a b\xE0.\nB\xE0 bi\u1EBFt th\u1EBF n\xE0o ch\xE1u c\u0169ng \u0111\u1EBFn. B\xE0 xin l\u1ED7i v\xEC kh\xF4ng \u0111\u1EE3i \u0111\u01B0\u1EE3c ch\xE1u."
+  foundAt: "B\xE1c \u0111\u01B0a th\u01B0 gi\u1EEF trong t\xFAi su\u1ED1t m\xF9a \u0111\xF4ng"

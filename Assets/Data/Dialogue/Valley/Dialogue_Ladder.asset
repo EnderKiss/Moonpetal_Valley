@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Ladder
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "M\u01B0\u1EDBp \u0111\xE3 xu\u1ED1ng"
+    requiredFlags:
+    - sq_cat_done
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\u0110\u0129a c\xE1 \u0111\xE3 s\u1EA1ch tr\u01A1n. Ch\u1EC9 c\xF2n m\u1EA5y c\xE1i x\u01B0\u01A1ng n\u1EB1m ngay ng\u1EAFn, nh\u01B0 M\u01B0\u1EDBp c\u1ED1 \xFD x\u1EBFp l\u1EA1i.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\u1EB7t \u0111\u0129a c\xE1 n\u01B0\u1EDBng"
+    requiredFlags:
+    - sq_cat_start
+    forbiddenFlags: []
+    requiredItems:
+    - item: {fileID: 11400000, guid: a8edcba8246075742b4de74c9f6e69c5, type: 2}
+      amount: 1
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen \u0111\u1EB7t \u0111\u0129a c\xE1 n\u01B0\u1EDBng xu\u1ED1ng ch\xE2n thang r\u1ED3i l\xF9i ra m\u1EA5y b\u01B0\u1EDBc.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Tr\xEAn m\xE1i, c\xE1i m\u0169i h\u1ED3ng c\u1EE7a M\u01B0\u1EDBp kh\u1ECBt kh\u1ECBt. N\xF3 nh\xECn xu\u1ED1ng, nh\xECn Elowen, r\u1ED3i l\u1EA1i nh\xECn \u0111\u0129a c\xE1.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>R\u1ED3i n\xF3 b\u01B0\u1EDBc t\u1EEBng b\u1EADc thang, ch\u1EADm r\xE3i nh\u01B0 ch\u01B0a t\u1EEBng c\xF3 chuy\u1EC7n g\xEC x\u1EA3y ra, ng\u1ED3i xu\u1ED1ng c\u1EA1nh \u0111\u0129a v\xE0 b\u1EAFt \u0111\u1EA7u \u0103n.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "Cu T\xED"
+      expression: 0
+      text: "M\u01B0\u1EDBp! M\u01B0\u1EDBp xu\u1ED1ng r\u1ED3i!"
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "Con m\xE8o \u0111\xE2u c\xF3 s\u1EE3 \u0111\u1ED9 cao. N\xF3 ch\u1EC9 ch\u1EDD ai \u0111\xF3 g\u1ECDi \u0111\xFAng c\xE1ch th\xF4i."
+    flagsToSet:
+    - sq_cat_done
+    - helper:Kid
+    itemsToTake:
+    - item: {fileID: 11400000, guid: a8edcba8246075742b4de74c9f6e69c5, type: 2}
+      amount: 1
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Tr\xE8o l\u1EA1i l\u1EA7n n\u1EEFa"
+    requiredFlags:
+    - sq_cat_tried_ladder
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Tr\xE8o l\xEAn n\u1EEFa th\xEC M\u01B0\u1EDBp l\u1EA1i ch\u1EA1y ra m\xE9p m\xE1i m\u1EA5t. Ph\u1EA3i \u0111\u1EC3 n\xF3 t\u1EF1 xu\u1ED1ng.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Tr\xE8o l\xEAn m\xE1i l\u1EA7n \u0111\u1EA7u (th\u1EA5t b\u1EA1i)"
+    requiredFlags:
+    - sq_cat_ladder_placed
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen tr\xE8o l\xEAn chi\u1EBFc thang g\u1ED7. Thang k\xEAu c\xF3t k\xE9t \u1EDF b\u1EADc th\u1EE9 ba.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 1
+      text: "M\u01B0\u1EDBp \u01A1i, l\u1EA1i \u0111\xE2y n\xE0o..."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u01B0\u1EDBp x\xF9 l\xF4ng, l\xF9i m\u1ED9t b\u01B0\u1EDBc, r\u1ED3i m\u1ED9t b\u01B0\u1EDBc n\u1EEFa, t\u1EDBi t\u1EADn m\xE9p m\xE1i b\xEAn kia. M\u1ED9t vi\xEAn ng\xF3i tr\u01B0\u1EE3t xu\u1ED1ng, v\u1EE1 \u0111\xE1nh choang.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "Cu T\xED"
+      expression: 0
+      text: "Ch\u1ECB \u01A1i \u0111\u1EEBng! N\xF3 ng\xE3 m\u1EA5t!"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen v\u1ED9i tr\xE8o xu\u1ED1ng. M\u01B0\u1EDBp v\u1EABn ng\u1ED3i tr\xEAn m\xE9p m\xE1i, \u0111u\xF4i qu\u1EA5t qua qu\u1EA5t l\u1EA1i.</i>"
+    flagsToSet:
+    - sq_cat_tried_ladder
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "D\u1EF1ng thang"
+    requiredFlags:
+    - sq_cat_start
+    forbiddenFlags: []
+    requiredItems:
+    - item: {fileID: 11400000, guid: 5b91b0c73ba6a824a8a2cac312c65e63, type: 2}
+      amount: 1
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen d\u1EF1ng c\xE1i thang v\xE0o m\xE9p m\xE1i ch\xE1i c\u1EE7i, l\u1EAFc th\u1EED cho ch\u1EAFc.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "Cu T\xED"
+      expression: 0
+      text: "\u0110\xFAng thang nh\xE0 em r\u1ED3i! B\u1EADc th\u1EE9 ba k\xEAu c\xF3t k\xE9t \u0111\u1EA5y, ch\u1ECB c\u1EA9n th\u1EADn."
+    flagsToSet:
+    - sq_cat_ladder_placed
+    itemsToTake:
+    - item: {fileID: 11400000, guid: 5b91b0c73ba6a824a8a2cac312c65e63, type: 2}
+      amount: 1
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Ch\u01B0a c\xF3 thang"
+    requiredFlags:
+    - sq_cat_start
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "M\xE1i cao qu\xE1, v\u1EDBi kh\xF4ng t\u1EDBi. Ph\u1EA3i c\xF3 c\xE1i thang m\u1EDBi \u0111\u01B0\u1EE3c."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Ch\xE1i c\u1EE7i nh\xE0 Cu T\xED. M\xE1i l\u1EE3p \u0111\xE1 xanh, cao qu\xE1 \u0111\u1EA7u ng\u01B0\u1EDDi.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

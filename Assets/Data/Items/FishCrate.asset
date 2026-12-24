@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 754f7007c4df59a4a82b8a18154db30f, type: 3}
+  m_Name: FishCrate
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 
+  displayName: "Th\xF9ng c\xE1"
+  description: "M\u1ED9t th\xF9ng c\xE1 t\u01B0\u01A1i c\u1EE7a b\xE1c L\u1ED9c, n\u1EB7ng tr\u0129u v\xE0 tanh r\xECnh."
+  icon: {fileID: 21300000, guid: 267032c81e3796e4cb8a011787b1878f, type: 3}
+  category: 4

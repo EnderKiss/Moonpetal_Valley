@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 552fa5c6a652e48468e0818923df3b9c, type: 3}
+  m_Name: ValleyTimeOfDay
+  m_EditorClassIdentifier: Assembly-CSharp::TimeOfDayProfile
+  rules:
+  - phase: 5
+    requiredFlags:
+    - tree_revived
+    forbiddenFlags:
+    - ending_spring
+  - phase: 3
+    requiredFlags:
+    - planted:garden_hope
+    forbiddenFlags: []
+  - phase: 2
+    requiredFlags:
+    - quest1_start
+    forbiddenFlags: []
+  - phase: 1
+    requiredFlags:
+    - gh_entered
+    forbiddenFlags: []
+  fallback: 0
+  looks:
+  - phase: 0
+    color: {r: 1, g: 0.74, b: 0.56, a: 1}
+    intensity: 0.85
+  - phase: 1
+    color: {r: 0.46, g: 0.52, b: 0.86, a: 1}
+    intensity: 0.45
+  - phase: 2
+    color: {r: 1, g: 0.93, b: 0.82, a: 1}
+    intensity: 0.95
+  - phase: 3
+    color: {r: 1, g: 0.97, b: 0.9, a: 1}
+    intensity: 1
+  - phase: 4
+    color: {r: 1, g: 0.8, b: 0.65, a: 1}
+    intensity: 0.85
+  - phase: 5
+    color: {r: 0.62, g: 0.62, b: 1, a: 1}
+    intensity: 0.55

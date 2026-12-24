@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Arrival
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "L\u1EA7n \u0111\u1EA7u ra b\u1EDD s\xF4ng"
+    requiredFlags: []
+    forbiddenFlags:
+    - river_arrived
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Con \u0111\u01B0\u1EDDng d\u1EABn xu\u1ED1ng m\u1ED9t d\xF2ng s\xF4ng r\u1ED9ng, n\u01B0\u1EDBc \u0111\u1EE5c m\xE0u \u0111\u1EA5t. Gi\u1EEFa d\xF2ng l\xE0 c\xE2y c\u1EA7u g\u1ED7 g\xE3y \u0111\xF4i, hai \u0111\u1EA7u c\u1EA7u ch\u0129a ra nh\u01B0 hai b\xE0n tay kh\xF4ng v\u1EDBi t\u1EDBi nhau.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 4
+      text: "\u0110\xE2y l\xE0 n\u01A1i Moonpetal t\u1EEBng n\u1EDF \u0111\u1EB9p nh\u1EA5t sao..."
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "B\xEAn n\xE0y c\xF3 ng\u01B0\u1EDDi. B\xEAn kia c\u0169ng c\xF3 ng\u01B0\u1EDDi. Nh\u01B0ng h\u1ECD kh\xF4ng nh\xECn nhau."
+    flagsToSet:
+    - river_arrived
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

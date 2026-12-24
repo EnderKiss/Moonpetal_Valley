@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Visit_Gardener
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "L\u1EC5 Trao H\u1EA1t \u1EDF nh\xE0 k\xEDnh"
+    requiredFlags:
+    - tree_revived
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "N\u0103m nay nh\xE0 k\xEDnh c\xF3 hai ng\u01B0\u1EDDi \u01B0\u01A1m h\u1EA1t. \u0110\xFAng nh\u01B0 ng\xE0y x\u01B0a."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "C\xE1i cu\u1ED1c n\xE0y treo tr\xEAn v\xE1ch su\u1ED1t t\u1EEB ng\xE0y b\xE0 \u1EA5y m\u1EA5t. H\xF4m nay n\xF3 l\u1EA1i c\xF3 vi\u1EC7c."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

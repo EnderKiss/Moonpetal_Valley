@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_WestLantern
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "M\u01B0\u1EE3n n\u1EEDa \u0111\xE8n b\u1EDD T\xE2y"
+    requiredFlags:
+    - q2_banks_helped
+    forbiddenFlags:
+    - q2_half_west
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Treo d\u01B0\u1EDBi m\xE1i hi\xEAn nh\xE0 \xF4ng Kh\u1EA3i l\xE0 n\u1EEDa chi\u1EBFc \u0111\xE8n l\u1ED3ng ph\u1EE7 \u0111\u1EA7y b\u1EE5i. N\xF3 ch\u01B0a bao gi\u1EDD b\u1ECB g\u1EE1 xu\u1ED1ng.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "\xD4ng Kh\u1EA3i \u01A1i, ch\xE1u m\u01B0\u1EE3n n\u1EEDa chi\u1EBFc \u0111\xE8n n\xE0y m\u1ED9t h\xF4m \u0111\u01B0\u1EE3c kh\xF4ng \u1EA1?"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng Kh\u1EA3i"
+      expression: 0
+      text: ...
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng Kh\u1EA3i"
+      expression: 0
+      text: "Nh\u1EB9 tay th\xF4i. Gi\u1EA5y m\u1EE5c l\u1EAFm r\u1ED3i."
+    flagsToSet:
+    - q2_half_west
+    itemsToTake: []
+    itemsToGive:
+    - item: {fileID: 11400000, guid: 664d0a0eff8795a4e95e8f0799717db7, type: 2}
+      amount: 1
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\xE3 m\u01B0\u1EE3n"
+    requiredFlags:
+    - q2_half_west
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Chi\u1EBFc m\xF3c d\u01B0\u1EDBi m\xE1i hi\xEAn gi\u1EDD tr\u1ED1ng tr\u01A1n.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>D\u01B0\u1EDBi m\xE1i hi\xEAn treo n\u1EEDa chi\u1EBFc \u0111\xE8n l\u1ED3ng c\u0169, ph\u1EE7 b\u1EE5i d\xE0y.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

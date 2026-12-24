@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryNote_Bench
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "Gh\u1EBF \u0111\xF4i"
+  body: "S\xE1ng n\xE0o \xF4ng \u1EA5y c\u0169ng ra gh\u1EBF \u0111\xF4i tr\u01B0\u1EDBc b\xE0, r\u1ED3i gi\u1EA3 v\u1EDD l\xE0 t\xECnh c\u1EDD. B\xE0 \u0111\u1EC3 \u1ED5 b\xE1nh th\u1EE9 hai l\xEAn ch\u1ED7 tr\u1ED1ng r\u1ED3i \u0111i. N\u0103m m\u01B0\u01A1i n\u0103m, \xF4ng \u1EA5y ch\u01B0a n\xF3i c\u1EA3m \u01A1n l\u1EA7n n\xE0o. \xD4ng \u1EA5y tr\u1EA3 b\u1EB1ng c\xE1ch kh\xE1c."
+  foundAt: "T\xFAi h\u1EA1t ch\xF4n \u1EDF cu\u1ED1i h\xE0ng c\xFAc tr\u1ED3ng l\u1EC7ch"

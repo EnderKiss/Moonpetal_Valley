@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Woodshed
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "T\xECm n\u1EEDa \u0111\xE8n b\u1EDD \u0110\xF4ng"
+    requiredFlags:
+    - q2_banks_helped
+    forbiddenFlags:
+    - q2_half_east
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen gi\xFAp b\xE1c T\xF9ng x\u1EBFp l\u1EA1i \u0111\u1ED1ng g\u1ED7 trong kho. D\u01B0\u1EDBi c\xF9ng, sau m\u1EA5y ch\u1ED3ng v\xE1n th\xF4ng, c\xF3 m\u1ED9t v\u1EADt \u0111\u01B0\u1EE3c b\u1ECDc c\u1EA9n th\u1EADn trong t\u1EA5m v\u1EA3i d\u1EA7u.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>N\u1EEDa chi\u1EBFc \u0111\xE8n l\u1ED3ng. Khung g\u1ED7 cong v\xEAnh m\u1ED9t b\xEAn, gi\u1EA5y d\xE1n r\xE1ch g\u1EA7n h\u1EBFt.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "B\xE1c T\xF9ng"
+      expression: 0
+      text: "...C\xE1i \u0111\xF3 \xE0. Ch\xE1u c\u1EE9 c\u1EA7m \u0111i. \u0110\u1EC3 \u0111\u1EA5y c\u0169ng ch\u1EB3ng \u0111\u1EC3 l\xE0m g\xEC."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "B\xE1c gi\u1EEF n\xF3 bao nhi\xEAu n\u0103m, m\xE0 l\u1EA1i b\u1ECDc k\u1EF9 th\u1EBF n\xE0y."
+    flagsToSet:
+    - q2_half_east
+    itemsToTake: []
+    itemsToGive:
+    - item: {fileID: 11400000, guid: f498735937cf39c4f98ff1c4cc9ce7a5, type: 2}
+      amount: 1
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Kho g\u1ED7 c\u1EE7a b\u1EDD \u0110\xF4ng, ch\u1EA5t \u0111\u1EA7y v\xE1n th\xF4ng c\xF2n th\u01A1m m\xF9i nh\u1EF1a. \u0110\u1EE7 \u0111\u1EC3 d\u1EF1ng l\u1EA1i c\u1EA3 m\u1ED9t c\xE2y c\u1EA7u.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

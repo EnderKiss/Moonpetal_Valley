@@ -1,0 +1,354 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Gardener
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "NV3: \u0111\xE3 nh\u1EADn th\u01B0 m\u1EDDi"
+    requiredFlags:
+    - q3_invited_village
+    forbiddenFlags:
+    - q3_gathered
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE1c \u0111\u01B0a th\u01B0 v\u1EEBa gh\xE9, \u0111\u01B0a t\u1EADn tay \xF4ng m\u1ED9t l\xE1 th\u01B0 m\u1EDDi. R\u1EEBng \xC1nh Tr\u0103ng \xE0... B\xE0 \u1EA5y c\u0169ng t\u1EEBng d\u1EABn c\u1EA3 l\xE0ng l\xEAn \u0111\xF3."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\xD4ng \u0111i l\u1EA5y c\xE1i cu\u1ED1c \u0111\xE3."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "NV3: c\u1EA7n g\u1ECDi m\u1ECDi ng\u01B0\u1EDDi"
+    requiredFlags:
+    - q3_need_everyone
+    forbiddenFlags:
+    - q3_invited_village
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "G\u1ECDi c\u1EA3 thung l\u0169ng \xE0? Ch\xE2n \xF4ng kh\xF4ng \u0111i h\u1EBFt t\u1EEBng nh\xE0 \u0111\u01B0\u1EE3c. Nh\u01B0ng trong l\xE0ng c\xF3 m\u1ED9t ng\u01B0\u1EDDi, c\u1EA3 \u0111\u1EDDi ch\u1EC9 l\xE0m m\u1ED7i vi\u1EC7c g\xF5 c\u1EEDa t\u1EEBng nh\xE0."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\u1ECDc ba m\u1EA9u gi\u1EA5y cho \xF4ng nghe"
+    requiredFlags:
+    - q1_bag_bench
+    forbiddenFlags:
+    - q1_read_to_gardener
+    requiredItems:
+    - item: {fileID: 11400000, guid: 18b507d5a209c3e49b6a5eb5130088ef, type: 2}
+      amount: 3
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "\xD4ng \u01A1i, ch\xE1u t\xECm \u0111\u01B0\u1EE3c ba t\xFAi h\u1EA1t c\u1EE7a b\xE0. Trong m\u1ED7i t\xFAi c\xF3 m\u1ED9t m\u1EA9u gi\u1EA5y."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "\"H\u1EA1t c\xFAc b\u1EA1c. M\xF9a thu n\u0103m \u1EA5y \xF4ng \u1EA5y tr\u1ED3ng sai lu\u1ED1ng, c\u1EA3 v\u01B0\u1EDDn n\u1EDF hoa l\u1EC7ch h\u1EBFt m\u1ED9t b\xEAn. \xD4ng \u1EA5y c\xE3i l\xE0 c\u1ED1 \xFD.\""
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\xD4ng l\xE0m v\u01B0\u1EDDn kh\xF4ng n\xF3i g\xEC. Nh\u01B0ng kh\xF3e mi\u1EC7ng \xF4ng kh\u1EBD \u0111\u1ED9ng.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "\"S\xE1ng n\xE0o \xF4ng \u1EA5y c\u0169ng ra gh\u1EBF \u0111\xF4i tr\u01B0\u1EDBc b\xE0, r\u1ED3i gi\u1EA3 v\u1EDD l\xE0 t\xECnh c\u1EDD.\""
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "T\xECnh c\u1EDD th\u1EADt m\xE0."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 3
+      text: "\"\xD4ng \u1EA5y b\u01B0\u1EDBng l\u1EAFm. Nh\u01B0ng \xF4ng \u1EA5y ch\u01B0a bao gi\u1EDD tr\u1ED3ng \u0111\u01B0\u1EE3c hoa m\u1ED9t m\xECnh. B\xE0 c\u0169ng v\u1EADy.\""
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\u01B0\u1EDBng \xE0... Kh\xF4ng ph\u1EA3i b\u01B0\u1EDBng \u0111\xE2u."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "N\u0103m b\xE0 \u1EA5y \u1ED1m, \xF4ng tr\u1ED3ng c\u1EA3 v\u01B0\u1EDDn m\u1ED9t m\xECnh. Kh\xF4ng b\xF4ng n\xE0o s\xE1ng. \xD4ng c\u1EE9 ngh\u0129 l\xE0 t\u1EA1i tay \xF4ng."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Hai ng\u01B0\u1EDDi ng\u1ED3i im r\u1EA5t l\xE2u tr\xEAn b\u1EADc th\u1EC1m. R\u1ED3i \xF4ng \u0111\u1EE9ng d\u1EADy, v\xE0o g\xF3c nh\xE0, l\u1EA5y chi\u1EBFc cu\u1ED1c c\u0169 treo tr\xEAn v\xE1ch xu\u1ED1ng.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Th\xF4i \u0111\u01B0\u1EE3c. \xD4ng tr\u1ED3ng c\xF9ng ch\xE1u."
+    flagsToSet:
+    - q1_read_to_gardener
+    - helper:Gardener
+    itemsToTake:
+    - item: {fileID: 11400000, guid: 18b507d5a209c3e49b6a5eb5130088ef, type: 2}
+      amount: 3
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\u01B0a b\xE1nh t\u1EADn tay: \xF4ng kh\xF4ng nh\u1EADn"
+    requiredFlags:
+    - q1_met_gardener
+    forbiddenFlags:
+    - sq_bread_refused
+    - sq_bread_placed
+    requiredItems:
+    - item: {fileID: 11400000, guid: 5e29e2cfff660db47b909e6fa2d8ea51, type: 2}
+      amount: 1
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 1
+      text: "\xD4ng \u01A1i, b\xE0 b\xE1n b\xE1nh g\u1EEDi \xF4ng \u1ED5 b\xE1nh h\u1EA1t d\u1EBB, c\xF2n n\xF3ng \u1EA1."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\xD4ng kh\xF4ng \u0111\xF3i."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\xD4ng kh\xF4ng nh\xECn \u1ED5 b\xE1nh. Nh\u01B0ng \xF4ng c\u0169ng kh\xF4ng nh\xECn \u0111i ch\u1ED7 kh\xE1c.</i>"
+    flagsToSet:
+    - sq_bread_refused
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u1ED4 b\xE1nh tr\xEAn gh\u1EBF \u0111\xE3 c\xF3 ng\u01B0\u1EDDi \u0103n"
+    requiredFlags:
+    - sq_bread_eaten
+    forbiddenFlags:
+    - sq_bread_thanked
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "...S\xE1ng nay tr\xEAn gh\u1EBF c\xF3 m\u1ED9t \u1ED5 b\xE1nh h\u1EA1t d\u1EBB."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\xD4ng kh\xF4ng h\u1ECFi ai \u0111\u1EC3 \u0111\u1EA5y. Ch\xE1u c\u0169ng \u0111\u1EEBng n\xF3i."
+    flagsToSet:
+    - sq_bread_thanked
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Sau khi b\u1EDD s\xF4ng n\u1EDF hoa"
+    requiredFlags:
+    - petal_unity
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "T\u1ED1i qua \xF4ng \u0111\u1EE9ng \u1EDF \u0111\xE2y c\u0169ng th\u1EA5y \xE1nh \u0111\xE8n b\xEAn s\xF4ng. Gi\u1ED1ng h\u1EC7t ng\xE0y x\u01B0a."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE0 \u1EA5y m\xE0 th\u1EA5y ch\u1EAFc c\u01B0\u1EDDi m\xE3i kh\xF4ng th\xF4i."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Sau khi nh\u1EADn th\u01B0 c\u1EE7a b\xE0: k\u1EC3 v\u1EC1 b\u1EDD s\xF4ng (b\u1EAFt \u0111\u1EA7u NV2)"
+    requiredFlags:
+    - planted:garden_hope
+    - sq_mail_done
+    forbiddenFlags:
+    - quest2_start
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Hai ng\u01B0\u1EDDi ng\u1ED3i tr\xEAn b\u1EADc th\u1EC1m, nh\xECn ra ph\xEDa con s\xF4ng. L\xE1 th\u01B0 c\u1EE7a b\xE0 n\u1EB1m trong t\xFAi \xE1o ng\u1EF1c \xF4ng, ch\u01B0a m\u1EDF.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Ng\xE0y x\u01B0a, b\u1EDD s\xF4ng l\xE0 n\u01A1i Moonpetal n\u1EDF \u0111\u1EB9p nh\u1EA5t thung l\u0169ng. \u0110\xEAm tr\u0103ng tr\xF2n, c\u1EA3 hai b\u1EDD s\xE1ng r\u1EF1c nh\u01B0 c\xF3 ai r\u1EA3i sao xu\u1ED1ng n\u01B0\u1EDBc."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Th\u1EBF b\xE2y gi\u1EDD th\xEC sao \u1EA1?"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE2y gi\u1EDD th\xEC... ch\xE1u t\u1EF1 xem \u0111i."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "C\u1EA7m l\u1EA5y m\u1EA5y h\u1EA1t n\xE0y. B\xF4ng hoa \u0111\u1EA7u ti\xEAn r\u1EE5ng h\u1EA1t s\xE1ng nay. Hoa \u1EDF \u0111\xE2u c\u0169ng c\u1EA7n ng\u01B0\u1EDDi gieo c\xF9ng."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Con \u0111\u01B0\u1EDDng xu\u1ED1ng b\u1EDD s\xF4ng, ch\u1ED7 t\u1EA5m bi\u1EC3n cu\u1ED1i c\xE1nh \u0111\u1ED3ng, gi\u1EDD \u0111\xE3 \u0111i \u0111\u01B0\u1EE3c.</i>"
+    flagsToSet:
+    - quest2_start
+    itemsToTake: []
+    itemsToGive:
+    - item: {fileID: 11400000, guid: d9cb160cae4a9334083a6d2b0a42c08e, type: 2}
+      amount: 3
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\u01B0\u1EDDng ra s\xF4ng \u0111\xE3 m\u1EDF"
+    requiredFlags:
+    - quest2_start
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Ra b\u1EDD s\xF4ng \u0111i ch\xE1u. \u0110\u01B0\u1EDDng \u1EDF cu\u1ED1i c\xE1nh \u0111\u1ED3ng \u1EA5y."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE2y gi\u1EDD th\xEC... ch\xE1u t\u1EF1 xem \u0111i."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Hoa v\u1EEBa n\u1EDF, ng\u1ED3i v\u1EDBi hoa"
+    requiredFlags:
+    - planted:garden_hope
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\xD4ng l\xE0m v\u01B0\u1EDDn ng\u1ED3i xu\u1ED1ng c\u1EA1nh b\xF4ng hoa, kh\xF4ng r\u1EDDi m\u1EAFt kh\u1ECFi n\xF3.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\u0110\u1EC3 \xF4ng ng\u1ED3i v\u1EDBi n\xF3 m\u1ED9t l\xFAc \u0111\xE3."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\xE3 \u0111\u1ECDc th\u01B0, ch\u1EDD gieo"
+    requiredFlags:
+    - q1_read_to_gardener
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "H\u1EA1t gi\u1ED1ng \u0111\xE2u, ch\xE1u? M\xECnh gieo \u1EDF lu\u1ED1ng gi\u1EEFa \u1EA5y, ch\u1ED7 b\xE0 \u1EA5y v\u1EDBi \xF4ng ch\u0103m m\u1EA5y ch\u1EE5c n\u0103m."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110ang t\xECm t\xFAi h\u1EA1t"
+    requiredFlags:
+    - q1_weeds_given
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE0 \u1EA5y g\u1EEDi h\u1EA1t ch\u1ED7 ng\u01B0\u1EDDi quen, r\u1ED3i \u0111\u1EC3 l\u1EA1i gi\u1EA5y cho ng\u01B0\u1EDDi ta l\u1EA7n theo. C\xE1i tr\xF2 \u1EA5y b\xE0 \u1EA5y ch\u01A1i c\u1EA3 \u0111\u1EDDi."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110ang d\u1ECDn ba lu\u1ED1ng"
+    requiredFlags:
+    - q1_met_gardener
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Ba lu\u1ED1ng \u1EA5y b\xE0 \u1EA5y t\u1EF1 tay vun. \xD4ng kh\xF4ng \u0111\u1EE5ng v\xE0o."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "G\u1EB7p l\u1EA7n \u0111\u1EA7u b\xEAn gh\u1EBF \u0111\xF4i"
+    requiredFlags:
+    - q1_asked_villagers
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\xD4ng c\u1EE5 \u0111\u1EE9ng c\u1EA1nh chi\u1EBFc gh\u1EBF \u0111\xF4i, nh\xECn v\xE0o ch\u1ED7 tr\u1ED1ng tr\xEAn gh\u1EBF.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: ...
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Ch\xE1u c\xF3 \u0111\xF4i m\u1EAFt c\u1EE7a b\xE0 \u1EA5y."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 3
+      text: "Ch\xE1u l\xE0 Elowen. B\xE0 \u0111\u1EC3 l\u1EA1i cho ch\xE1u m\u1ED9t h\u1EA1t gi\u1ED1ng. S\u1ED5 c\u1EE7a b\xE0 vi\u1EBFt r\u1EB1ng n\xF3 c\u1EA7n hai \u0111\xF4i tay."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\xD4ng kh\xF4ng tr\u1ED3ng g\xEC n\u1EEFa."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\xD4ng quay \u0111i, b\u01B0\u1EDBc ch\u1EADm v\u1EC1 ph\xEDa c\xE1nh \u0111\u1ED3ng.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "S\xE1ng n\xE0o \xF4ng c\u0169ng ra \u0111\xE2y, m\xE0 kh\xF4ng ng\u1ED3i xu\u1ED1ng..."
+    flagsToSet:
+    - q1_met_gardener
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t \xF4ng c\u1EE5 \u0111\u1EE9ng b\xEAn chi\u1EBFc gh\u1EBF \u0111\xF4i, hai tay ch\u1EAFp sau l\u01B0ng. \xD4ng kh\xF4ng quay l\u1EA1i.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3491bdd7e686df46bf3eadf9e1fabce, type: 3}
+  m_Name: Quest_Side_Pot
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  id: sq_pot
+  title: "H\u1EA1t c\u1EE7a Cu T\xED"
+  summary: "B\xE0 g\u1EEDi Cu T\xED m\u1ED9t h\u1EA1t gi\u1ED1ng, d\u1EB7n m\u1ED7i ng\xE0y t\u01B0\u1EDBi m\u1ED9t l\u1EA7n."
+  startFlag: sq_mail_kid
+  steps:
+  - description: "Cu T\xED t\u01B0\u1EDBi m\xE3i m\xE0 h\u1EA1t kh\xF4ng l\xEAn. Xem th\u1EED c\xE1i ch\u1EADu d\u01B0\u1EDBi c\u1EEDa s\u1ED5 nh\xE0 Cu T\xED."
+    kind: 5
+    completionFlag: sq_pot_tried
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "Cu T\xED t\u01B0\u1EDBi m\u1ED9t m\xECnh, h\u1EA1t n\u1EB1m im. M\xECnh t\u01B0\u1EDBi m\u1ED9t m\xECnh, h\u1EA1t c\u0169ng n\u1EB1m im."
+    kind: 0
+    completionFlag: sq_pot_sprout
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  rewardFlags: []
+  rewardItems: []
+  rewardDiaryPages: []

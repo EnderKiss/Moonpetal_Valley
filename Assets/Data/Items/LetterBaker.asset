@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 754f7007c4df59a4a82b8a18154db30f, type: 3}
+  m_Name: LetterBaker
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 
+  displayName: "Th\u01B0 g\u1EEDi b\xE0 b\xE1n b\xE1nh"
+  description: "Phong b\xEC m\xE0u kem, n\xE9t ch\u1EEF nghi\xEAng c\u1EE7a b\xE0. B\xE1c \u0111\u01B0a th\u01B0 \u0111\xE3 gi\u1EEF n\xF3 su\u1ED1t m\xF9a \u0111\xF4ng."
+  icon: {fileID: 21300000, guid: 40ef9cc22f113344c9dfd43e19c7f07d, type: 3}
+  category: 4

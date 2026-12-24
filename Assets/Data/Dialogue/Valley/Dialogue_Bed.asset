@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Bed
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "\u0110\xE3 th\u1EED gieo"
+    requiredFlags:
+    - gh_tried_planting
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "H\u1EA1t n\xE0y c\u1EA7n hai \u0111\xF4i tay. \u0110\xF4i tay th\u1EE9 hai l\xE0 c\u1EE7a ai nh\u1EC9?"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Gieo l\u1EA7n \u0111\u1EA7u th\u1EA5t b\u1EA1i"
+    requiredFlags:
+    - bong_awake
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen gieo h\u1EA1t gi\u1ED1ng xu\u1ED1ng lu\u1ED1ng \u0111\u1EA5t, t\u01B0\u1EDBi n\u01B0\u1EDBc r\u1ED3i ch\u1EDD \u0111\u1EE3i. M\u1ED9t ng\xE0y, r\u1ED3i hai ng\xE0y.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>H\u1EA1t gi\u1ED1ng v\u1EABn n\u1EB1m im d\u01B0\u1EDBi \u0111\u1EA5t, \xE1nh s\xE1ng kh\xF4ng m\u1EA1nh l\xEAn ch\xFAt n\xE0o.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\u0110\xEAm th\u1EE9 ba, c\xF4 l\u1EADt cu\u1ED1n s\u1ED5 c\u1EE7a b\xE0. \u1EDE m\u1ED9t trang g\u1EA7n cu\u1ED1i c\xF3 m\u1ED9t d\xF2ng ch\u1EEF \u0111\u01B0\u1EE3c g\u1EA1ch ch\xE2n hai l\u1EA7n:</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i><i>H\u1EA1t n\xE0y c\u1EA7n hai \u0111\xF4i tay.</i></i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Hai \u0111\xF4i tay... \u0110\xF4i tay th\u1EE9 hai l\xE0 c\u1EE7a ai?"
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "M\xECnh... kh\xF4ng bi\u1EBFt. Nh\u01B0ng d\u01B0\u1EDBi kia c\xF3 nhi\u1EC1u nh\xE0 l\u1EAFm."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen nh\u1EB7t h\u1EA1t gi\u1ED1ng l\xEAn, c\u1EA5t l\u1EA1i v\xE0o t\xFAi, r\u1ED3i nh\xECn xu\u1ED1ng ng\xF4i l\xE0ng d\u01B0\u1EDBi ch\xE2n \u0111\u1ED3i.</i>"
+    flagsToSet:
+    - gh_tried_planting
+    - quest1_start
+    - diary:DiaryPage_TwoHands
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "M\u1ED9t lu\u1ED1ng \u0111\u1EA5t tr\u1ED1ng. M\xECnh n\xEAn t\xECm xem b\xE0 \u0111\u1EC3 l\u1EA1i g\xEC tr\u01B0\u1EDBc \u0111\xE3."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

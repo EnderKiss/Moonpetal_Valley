@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryMural_1
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "Tranh \u0111\xE1 II: C\xE2y \xC1nh Tr\u0103ng"
+  body: "M\u1EA7m c\xE2y l\u1EDBn d\u1EA7n th\xE0nh m\u1ED9t c\xE1i c\xE2y kh\u1ED5ng l\u1ED3, t\xE1n l\xE1 s\xE1ng nh\u01B0 tr\u0103ng. D\u01B0\u1EDBi g\u1ED1c, hoa Moonpetal n\u1EDF k\xEDn m\u1EB7t \u0111\u1EA5t.\nHoa nu\xF4i c\xE2y. C\xE2y gi\u1EEF cho thung l\u0169ng s\u1ED1ng."
+  foundAt: "Tranh kh\u1EAFc tr\xEAn phi\u1EBFn \u0111\xE1 trong t\xE0n t\xEDch"

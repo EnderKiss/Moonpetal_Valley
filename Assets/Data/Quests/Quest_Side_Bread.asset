@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3491bdd7e686df46bf3eadf9e1fabce, type: 3}
+  m_Name: Quest_Side_Bread
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  id: sq_bread
+  title: "\u1ED4 b\xE1nh th\u1EE9 hai"
+  summary: "Trong th\u01B0, b\xE0 nh\u1EDD b\xE0 b\xE1n b\xE1nh mang \u1ED5 b\xE1nh th\u1EE9 hai cho \xF4ng l\xE0m v\u01B0\u1EDDn. B\xE0 b\xE1n b\xE1nh kh\xF4ng d\xE1m."
+  startFlag: sq_mail_baker
+  steps:
+  - description: "B\xE0 b\xE1n b\xE1nh s\u1EBD n\u01B0\u1EDBng \u1ED5 th\u1EE9 hai, n\u1EBFu ti\u1EC7m c\xF2n b\u1ED9t."
+    kind: 0
+    completionFlag: sq_bread_given
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "\xD4ng \u1EA5y s\u0129 di\u1EC7n, ch\u1EB3ng nh\u1EADn t\u1EADn tay ai th\u1EE9 g\xEC. Ng\xE0y x\u01B0a b\xE0 c\u1EA7m b\xE1nh \u0111i ra ph\xEDa qu\u1EA3ng tr\u01B0\u1EDDng."
+    kind: 6
+    completionFlag: sq_bread_placed
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "\u1ED4 b\xE1nh n\u1EB1m tr\xEAn gh\u1EBF \u0111\xF4i r\u1ED3i. C\u1EE9 \u0111\u1EC3 \u0111\xF3, \u0111i l\xE0m vi\u1EC7c kh\xE1c \u0111\xE3."
+    kind: 5
+    completionFlag: sq_bread_eaten
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "Quay l\u1EA1i xem chi\u1EBFc gh\u1EBF \u0111\xF4i."
+    kind: 5
+    completionFlag: sq_bread_flower
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  - description: "Mang th\u1EE9 t\xECm th\u1EA5y tr\xEAn gh\u1EBF v\u1EC1 cho b\xE0 b\xE1n b\xE1nh."
+    kind: 0
+    completionFlag: sq_baker_done
+    requiredItem: {fileID: 0}
+    requiredAmount: 1
+  rewardFlags: []
+  rewardItems: []
+  rewardDiaryPages: []

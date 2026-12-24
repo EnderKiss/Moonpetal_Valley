@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryPage_TwoHands
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "Hai \u0111\xF4i tay"
+  body: "...\u01B0\u01A1m trong ch\u1EADu nh\u1ECF cho \u0111\u1EBFn khi h\u1EA1t \u1EA5m l\xEAn, r\u1ED3i m\u1EDBi \u0111\u01B0a ra lu\u1ED1ng.\nH\u1EA1t n\xE0y c\u1EA7n hai \u0111\xF4i tay."
+  foundAt: "M\u1ED9t trang g\u1EA7n cu\u1ED1i s\u1ED5, d\xF2ng cu\u1ED1i \u0111\u01B0\u1EE3c g\u1EA1ch ch\xE2n hai l\u1EA7n"

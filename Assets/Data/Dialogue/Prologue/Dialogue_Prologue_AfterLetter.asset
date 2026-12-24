@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Prologue_AfterLetter
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "Sau khi \u0111\u1ECDc th\u01B0"
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Trong phong b\xEC c\xF2n m\u1ED9t chi\u1EBFc ch\xECa kh\xF3a \u0111\u1ED3ng, tay c\u1EA7m \u0111\xE3 x\u1EC9n m\xE0u v\xEC \u0111\u01B0\u1EE3c n\u1EAFm qu\xE1 nhi\u1EC1u l\u1EA7n.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 4
+      text: "Moonpetal Valley... C\xE1i thung l\u0169ng c\xF3 hoa ph\xE1t s\xE1ng d\u01B0\u1EDBi tr\u0103ng m\xE0 b\xE0 hay k\u1EC3."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "M\xECnh c\u1EE9 t\u01B0\u1EDFng \u0111\xF3 ch\u1EC9 l\xE0 chuy\u1EC7n c\u1ED5 t\xEDch b\xE0 b\u1ECBa ra cho m\xECnh ng\u1EE7 ngon."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 1
+      text: "B\xE0 mu\u1ED1n m\xECnh l\xE0m cho nh\xE0 k\xEDnh xanh tr\u1EDF l\u1EA1i. V\u1EADy th\xEC... m\xECnh s\u1EBD \u0111i."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Ph\u1EA3i x\u1EBFp \u0111\u1ED3 v\xE0o ba l\xF4 th\xF4i."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []

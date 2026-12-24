@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 754f7007c4df59a4a82b8a18154db30f, type: 3}
+  m_Name: DriedFish
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 
+  displayName: "X\xE2u c\xE1 kh\xF4"
+  description: "Hai con c\xE1 kh\xF4 bu\u1ED9c chung m\u1ED9t s\u1EE3i d\xE2y. B\xE1c \u0111\u01B0a th\u01B0 b\u1EA3o ng\u01B0\u1EDDi b\xEAn s\xF4ng g\u1EEDi bi\u1EBFu t\u1EEB h\u1ED3i c\xE2y c\u1EA7u c\xF2n \u0111\u1EE9ng."
+  icon: {fileID: 21300000, guid: 7b97c80de59bdca4c8348513e3daa190, type: 3}
+  category: 4

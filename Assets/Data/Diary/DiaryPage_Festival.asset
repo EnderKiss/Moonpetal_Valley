@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryPage_Festival
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "L\u1EC5 Trao H\u1EA1t"
+  body: "M\u1ED7i m\xF9a xu\xE2n, h\u1EA1t \u01B0\u01A1m trong nh\xE0 k\xEDnh \u0111\u01B0\u1EE3c chia cho m\u1ECDi ng\u01B0\u1EDDi: ng\u01B0\u1EDDi trong l\xE0ng, ng\u01B0\u1EDDi hai b\u1EDD s\xF4ng, ng\u01B0\u1EDDi s\u1ED1ng g\u1EA7n r\u1EEBng. Ai c\u0169ng gieo m\u1ED9t \xEDt, \u1EDF \u0111\xE2u c\u0169ng \u0111\u01B0\u1EE3c.\nL\u1EC5 n\u0103m n\xE0o c\u0169ng l\xE0m tr\xEAn c\xE2y c\u1EA7u, ch\u1ED7 hai b\u1EDD g\u1EB7p nhau. \u0110\xE8n c\u1EE7a hai c\u1EADu nh\xF3c \u1EA5y n\u0103m n\xE0o c\u0169ng \u0111\u1EB9p nh\u1EA5t."
+  foundAt: "G\xF3i trong gi\u1EA5y d\u1EA7u, nh\xE9t trong khe \u0111\xE1 d\u01B0\u1EDBi tr\u1EE5 c\u1EA7u"

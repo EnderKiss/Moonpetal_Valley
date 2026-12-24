@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_CrookedRow
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "T\xFAi h\u1EA1t th\u1EE9 hai"
+    requiredFlags:
+    - q1_bag_bakery
+    forbiddenFlags:
+    - q1_bag_field
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t h\xE0ng c\xFAc kh\xF4 ch\u1EA1y xi\xEAn qua v\u01B0\u1EDDn, c\u1EAFt ngang m\u1ECDi lu\u1ED1ng kh\xE1c. <i>\"Tr\u1ED3ng sai lu\u1ED1ng\"</i>, b\xE0 vi\u1EBFt th\u1EBF.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen l\u1EA7n theo h\xE0ng c\xFAc \u0111\u1EBFn g\u1ED1c cu\u1ED1i c\xF9ng. V\xF9i n\xF4ng d\u01B0\u1EDBi \u0111\u1EA5t l\xE0 m\u1ED9t c\xE1i h\u0169 s\xE0nh, trong c\xF3 m\u1ED9t t\xFAi gi\u1EA5y.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 1
+      text: "L\u1EA1i m\u1ED9t m\u1EA9u gi\u1EA5y n\u1EEFa."
+    flagsToSet:
+    - q1_bag_field
+    - diary:DiaryNote_Bench
+    itemsToTake: []
+    itemsToGive:
+    - item: {fileID: 11400000, guid: 18b507d5a209c3e49b6a5eb5130088ef, type: 2}
+      amount: 1
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\xE3 l\u1EA5y t\xFAi h\u1EA1t"
+    requiredFlags:
+    - q1_bag_field
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>H\xE0ng c\xFAc tr\u1ED3ng l\u1EC7ch. \xD4ng b\u1EA3o l\xE0 c\u1ED1 \xFD.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t h\xE0ng c\xFAc kh\xF4 ch\u1EA1y xi\xEAn, l\u1EC7ch h\u1EB3n so v\u1EDBi c\xE1c lu\u1ED1ng trong v\u01B0\u1EDDn.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryMural_3
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "Tranh \u0111\xE1 IV: Ng\u01B0\u1EDDi l\u1EA1"
+  body: "M\u1ED9t ng\u01B0\u1EDDi l\u1EA1 \u0111i m\u1ED9t m\xECnh v\xE0o thung l\u0169ng, trong tay c\u1EA7m m\u1ED9t n\u1EAFm h\u1EA1t s\xE1ng.\nPh\xEDa tr\u01B0\u1EDBc ng\u01B0\u1EDDi \u1EA5y, nh\u1EEFng ng\xF4i nh\xE0 c\xF2n t\u1ED1i \u0111\xE8n."
+  foundAt: "Phi\u1EBFn \u0111\xE1 cu\u1ED1i c\xF9ng, g\u1EA7n g\u1ED1c c\xE2y"

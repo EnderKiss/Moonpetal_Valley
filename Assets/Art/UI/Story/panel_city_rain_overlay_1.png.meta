@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 2077e343d07c9264d887d8a3d2fab1a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6652636770598954053
+    second: panel_city_rain_overlay_1_0
+  - first:
+      213: 8987497019713056822
+    second: panel_city_rain_overlay_1_1
+  - first:
+      213: -7438405965635588634
+    second: panel_city_rain_overlay_1_2
+  - first:
+      213: -1940988493022953971
+    second: panel_city_rain_overlay_1_3
+  - first:
+      213: -5824227121470070378
+    second: panel_city_rain_overlay_1_4
+  - first:
+      213: 6178159606436487081
+    second: panel_city_rain_overlay_1_5
+  - first:
+      213: 1438274694277639081
+    second: panel_city_rain_overlay_1_6
+  - first:
+      213: -6971093153295599820
+    second: panel_city_rain_overlay_1_7
+  - first:
+      213: 7091963052494650583
+    second: panel_city_rain_overlay_1_8
+  - first:
+      213: 7540502810100347272
+    second: panel_city_rain_overlay_1_9
+  - first:
+      213: 4344092924304103100
+    second: panel_city_rain_overlay_1_10
+  - first:
+      213: -9173304883187164324
+    second: panel_city_rain_overlay_1_11
+  - first:
+      213: -8962885567847946035
+    second: panel_city_rain_overlay_1_12
+  - first:
+      213: 5560602274049351148
+    second: panel_city_rain_overlay_1_13
+  - first:
+      213: -7836460017316280954
+    second: panel_city_rain_overlay_1_14
+  - first:
+      213: 4420100326963357302
+    second: panel_city_rain_overlay_1_15
+  - first:
+      213: 4256568722182341384
+    second: panel_city_rain_overlay_1_16
+  - first:
+      213: 4814387554034494782
+    second: panel_city_rain_overlay_1_17
+  - first:
+      213: 2194109179281805809
+    second: panel_city_rain_overlay_1_18
+  - first:
+      213: -6644656095498638365
+    second: panel_city_rain_overlay_1_19
+  - first:
+      213: -3060312965493204239
+    second: panel_city_rain_overlay_1_20
+  - first:
+      213: 8586612603401062734
+    second: panel_city_rain_overlay_1_21
+  - first:
+      213: 866685319483656498
+    second: panel_city_rain_overlay_1_22
+  - first:
+      213: 4264712469413034194
+    second: panel_city_rain_overlay_1_23
+  - first:
+      213: 8010038727109370246
+    second: panel_city_rain_overlay_1_24
+  - first:
+      213: -181482235918120893
+    second: panel_city_rain_overlay_1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 137
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544a04b45e9e25c50800000000000000
+      internalID: 6652636770598954053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 134
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630f0efebe00abc70800000000000000
+      internalID: 8987497019713056822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 33
+        width: 65
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ede4234f2975c890800000000000000
+      internalID: -7438405965635588634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_3
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 126
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0efe38df393015e0800000000000000
+      internalID: -1940988493022953971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 141
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691a4958a403c2fa0800000000000000
+      internalID: -5824227121470070378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 62
+        width: 58
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af5053cd6b3db550800000000000000
+      internalID: 6178159606436487081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_6
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 129
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab2ad1d637c5f310800000000000000
+      internalID: 1438274694277639081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_7
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 127
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43778a526b3b14f90800000000000000
+      internalID: -6971093153295599820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_8
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 134
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc732842d6bb6260800000000000000
+      internalID: 7091963052494650583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 82
+        width: 37
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881bddfba5f35a860800000000000000
+      internalID: 7540502810100347272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_10
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 69
+        width: 18
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb61f68af71594c30800000000000000
+      internalID: 4344092924304103100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_11
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 91
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bd54d9fcfd1b080800000000000000
+      internalID: -9173304883187164324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_12
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 85
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8a2fd301f6d9380800000000000000
+      internalID: -8962885567847946035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_13
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 82
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedd0f19e4a3b2d40800000000000000
+      internalID: 5560602274049351148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_14
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 33
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685cf43322d4f3390800000000000000
+      internalID: -7836460017316280954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 41
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6762d3424d9575d30800000000000000
+      internalID: 4420100326963357302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_16
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 62
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80387b753be521b30800000000000000
+      internalID: 4256568722182341384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_17
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 57
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3da94109f320d240800000000000000
+      internalID: 4814387554034494782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_18
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 37
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f114857caa037e10800000000000000
+      internalID: 2194109179281805809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_19
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 49
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb6b2d6c7079c3a0800000000000000
+      internalID: -6644656095498638365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_20
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 36
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa514672959785d0800000000000000
+      internalID: -3060312965493204239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_21
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 49
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49cc914ba6c92770800000000000000
+      internalID: 8586612603401062734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_22
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 41
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2398ed7c4b5170c00800000000000000
+      internalID: 866685319483656498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_23
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 33
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8fa80456d4f2b30800000000000000
+      internalID: 4264712469413034194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_24
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 63
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681e97688cf592f60800000000000000
+      internalID: 8010038727109370246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panel_city_rain_overlay_1_25
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 36
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3488e033ede3b7df0800000000000000
+      internalID: -181482235918120893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_KidPot
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "C\xE2y \u0111\xE3 n\u1EDF"
+    requiredFlags:
+    - sq_pot_sprout
+    - tree_revived
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t b\xF4ng Moonpetal nh\u1ECF n\u1EDF trong ch\u1EADu c\u1EE7a Cu T\xED, s\xE1ng d\u1ECBu nh\u01B0 m\u1ED9t ng\u1ECDn \u0111\xE8n ng\u1EE7.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "M\u1EA7m \u0111\xE3 l\xEAn"
+    requiredFlags:
+    - sq_pot_sprout
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>C\xE1i m\u1EA7m xanh b\u1EA1c trong ch\u1EADu c\u1EE7a Cu T\xED. H\xF4m nay n\xF3 cao h\u01A1n h\xF4m qua m\u1ED9t ch\xFAt.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\xE3 t\u01B0\u1EDBi th\u1EED"
+    requiredFlags:
+    - sq_pot_tried
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\u0110\u1EA5t c\xF2n \u01B0\u1EDBt \u0111\u1EABm. T\u01B0\u1EDBi th\xEAm c\u0169ng th\u1EBF th\xF4i.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "T\u01B0\u1EDBi th\u1EED m\u1ED9t m\xECnh"
+    requiredFlags:
+    - sq_mail_kid
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t c\xE1i ch\u1EADu \u0111\u1EA5t d\u01B0\u1EDBi c\u1EEDa s\u1ED5. \u0110\u1EA5t nh\xE3o ra v\xEC \u0111\u01B0\u1EE3c t\u01B0\u1EDBi qu\xE1 tay.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen m\xFAc m\u1ED9t g\xE1o n\u01B0\u1EDBc m\u01B0a t\u1EEB c\xE1i th\xF9ng c\u1EA1nh ch\xE1i c\u1EE7i, t\u01B0\u1EDBi th\u1EADt ch\u1EADm. R\u1ED3i ch\u1EDD.</i>"
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Ch\u1EB3ng c\xF3 g\xEC c\u1EA3. Gi\u1ED1ng h\u1EC7t c\xE1i h\u1EA1t c\u1EE7a m\xECnh trong nh\xE0 k\xEDnh."
+    flagsToSet:
+    - sq_pot_tried
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t c\xE1i ch\u1EADu \u0111\u1EA5t tr\u1ED1ng.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

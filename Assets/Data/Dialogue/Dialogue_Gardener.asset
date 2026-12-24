@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Gardener
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "Sau khi \u0111\xE3 gieo h\u1EA1t"
+    requiredFlags:
+    - planted:garden_hope
+    forbiddenFlags: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE0 \u1EA5y hay b\u1EA3o, hoa n\xE0y kh\xF4ng ch\u1ECBu n\u1EDF cho ai m\u1ED9t m\xECnh."
+    flagsToSet: []
+  - note: "\u0110\xE3 t\xECm \u0111\u1EE7 ba t\xFAi h\u1EA1t: \u0111\u1ECDc m\u1EA9u gi\u1EA5y cho \xF4ng nghe"
+    requiredFlags:
+    - quest:Quest_01_ForgottenGarden:step:3
+    forbiddenFlags:
+    - q1_read_to_gardener
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: Elowen
+      expression: 0
+      text: "\xD4ng \u01A1i, ch\xE1u t\xECm \u0111\u01B0\u1EE3c ba t\xFAi h\u1EA1t gi\u1ED1ng r\u1ED3i. B\xE0 \u0111\u1EC3 l\u1EA1i c\u1EA3 nh\u1EEFng m\u1EA9u gi\u1EA5y n\xE0y."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: Elowen
+      expression: 0
+      text: "\"H\u1EA1t c\xFAc b\u1EA1c. M\xF9a thu n\u0103m \u1EA5y \xF4ng \u1EA5y tr\u1ED3ng sai lu\u1ED1ng, c\u1EA3 v\u01B0\u1EDDn n\u1EDF hoa l\u1EC7ch h\u1EBFt m\u1ED9t b\xEAn. \xD4ng \u1EA5y c\xE3i l\xE0 c\u1ED1 \xFD. B\xE0 c\u01B0\u1EDDi su\u1ED1t c\u1EA3 tu\u1EA7n.\""
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE0 \u1EA5y c\xF2n nh\u1EDB c\u1EA3 chuy\u1EC7n \u0111\xF3 \xE0."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: Elowen
+      expression: 3
+      text: "\"N\u1EBFu m\u1ED9t ng\xE0y b\xE0 kh\xF4ng c\xF2n \u1EDF \u0111\xE2y, \xF4ng \u1EA5y s\u1EBD kh\xF4ng tr\u1ED3ng n\u1EEFa \u0111\xE2u. \xD4ng \u1EA5y b\u01B0\u1EDBng l\u1EAFm. Nh\u01B0ng n\u1EBFu c\xF3 ai \u0111\xF3 ch\u1ECBu ng\u1ED3i xu\u1ED1ng c\u1EA1nh \xF4ng \u1EA5y, \xF4ng \u1EA5y s\u1EBD l\u1EA1i c\u1EA7m cu\u1ED1c th\xF4i.\""
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\u01B0\u1EDBng l\u1EAFm c\u01A1 \u0111\u1EA5y... Th\xF4i \u0111\u01B0\u1EE3c. \xD4ng tr\u1ED3ng c\xF9ng ch\xE1u."
+    flagsToSet:
+    - q1_read_to_gardener
+    - helper:gardener
+  - note: "\u0110\xE3 d\u1ECDn v\u01B0\u1EDDn xong, ch\u01B0a \u0111\u1EE7 t\xFAi h\u1EA1t"
+    requiredFlags:
+    - quest:Quest_01_ForgottenGarden:step:2
+    forbiddenFlags:
+    - quest:Quest_01_ForgottenGarden:step:3
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Lu\u1ED1ng n\xE0y ng\xE0y x\u01B0a tr\u1ED3ng hoa c\xFAc b\u1EA1c. B\xE0 \u1EA5y b\u1EA3o hoa c\xFAc b\u1EA1c n\u1EDF v\xE0o th\xE1ng M\u01B0\u1EDDi th\xEC c\u1EA3 m\xF9a \u0111\xF4ng s\u1EBD \u1EA5m."
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "B\xE0 \u1EA5y hay gi\u1EA5u h\u1EA1t gi\u1ED1ng kh\u1EAFp l\xE0ng. Ch\xE1u th\u1EED \u0111i t\xECm xem."
+    flagsToSet: []
+  - note: "\u0110ang d\u1ECDn v\u01B0\u1EDDn"
+    requiredFlags:
+    - q1_met_gardener
+    forbiddenFlags:
+    - quest:Quest_01_ForgottenGarden:step:2
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "C\u1ED9t \u0111\xF3 ph\u1EA3i ch\xF4n s\xE2u h\u01A1n. \u0110\u1EA5t ch\u1ED7 n\xE0y m\u1EC1m."
+    flagsToSet: []
+  - note: "G\u1EB7p l\u1EA7n \u0111\u1EA7u, sau khi \u0111\xE3 h\u1ECFi d\xE2n l\xE0ng"
+    requiredFlags:
+    - quest1_start
+    forbiddenFlags:
+    - q1_met_gardener
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "Ch\xE1u c\xF3 \u0111\xF4i m\u1EAFt c\u1EE7a b\xE0 \u1EA5y."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: Elowen
+      expression: 3
+      text: "H\u1EA1t gi\u1ED1ng n\xE0y c\u1EA7n hai \u0111\xF4i tay \u1EA1. \xD4ng gi\xFAp ch\xE1u \u0111\u01B0\u1EE3c kh\xF4ng?"
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\xD4ng kh\xF4ng tr\u1ED3ng g\xEC n\u1EEFa."
+    flagsToSet:
+    - q1_met_gardener
+  - note: "M\u1EB7c \u0111\u1ECBnh (ch\u01B0a b\u1EAFt \u0111\u1EA7u nhi\u1EC7m v\u1EE5)"
+    requiredFlags: []
+    forbiddenFlags: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "\xD4ng l\xE0m v\u01B0\u1EDDn"
+      expression: 0
+      text: "\xD4ng kh\xF4ng tr\u1ED3ng g\xEC n\u1EEFa."
+    flagsToSet: []

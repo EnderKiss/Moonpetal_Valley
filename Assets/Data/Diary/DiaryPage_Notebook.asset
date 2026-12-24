@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a80514de654d2644abc5a36d9328ac5, type: 3}
+  m_Name: DiaryPage_Notebook
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryPageData
+  id: 
+  title: "S\u1ED5 tay c\u1EE7a b\xE0"
+  body: "T\u01B0\u1EDBi v\xE0o bu\u1ED5i s\u1EDBm, khi \u0111\u1EA5t c\xF2n m\xE1t. H\u1EA1t Moonpetal \u01B0a \xE1nh tr\u0103ng h\u01A1n \xE1nh n\u1EAFng.\n\u0110\u1EEBng \u0111\u1EC3 lu\u1ED1ng n\xE0o tr\u1ED1ng qu\xE1 m\u1ED9t m\xF9a. \u0110\u1EA5t c\u0169ng bi\u1EBFt bu\u1ED3n."
+  foundAt: "Tr\xEAn b\xE0n trong nh\xE0 k\xEDnh"

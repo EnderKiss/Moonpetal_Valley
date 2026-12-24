@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Prologue_Boxes
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "Sau khi \u0111\u1ECDc th\u01B0 c\u1EE7a b\xE0"
+    requiredFlags:
+    - prologue_letter_read
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 3
+      text: "C\xF3 khi l\u1EA7n t\u1EDBi m\u1EDF ch\xFAng ra l\xE0 \u1EDF m\u1ED9t n\u01A1i kh\xE1c."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+  - note: "Tr\u01B0\u1EDBc khi \u0111\u1ECDc th\u01B0 (m\u1EB7c \u0111\u1ECBnh)"
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Th\xF9ng \u0111\u1ED3 t\u1EEB h\u1ED3i chuy\u1EC3n \u0111\u1EBFn \u0111\xE2y. Hai n\u0103m r\u1ED3i v\u1EABn ch\u01B0a m\u1EDF h\u1EBFt."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []

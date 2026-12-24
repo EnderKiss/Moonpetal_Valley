@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Market
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "\u0110\xE3 c\xF3 c\xE1"
+    requiredFlags:
+    - sq_fish_done
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Qu\u1EA7y ch\u1EE3 b\u1EDD \u0110\xF4ng h\xF4m nay c\xF3 m\xF9i c\xE1 t\u01B0\u01A1i. T\u1EA5m b\u1EA3ng <i>C\xE1 s\xF4ng</i> \u0111\u01B0\u1EE3c ai \u0111\xF3 lau s\u1EA1ch.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "C\xF4 M\u1EADn \u0111\xE3 nh\u1EADn l\u1EDDi"
+    requiredFlags:
+    - sq_fish_delivered
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "C\xF4 M\u1EADn"
+      expression: 0
+      text: "T\xF4i x\u1EAFn qu\u1EA7n xong r\u1ED3i \u0111\xE2y. Ra kh\xFAc s\xF4ng c\u1EA1n th\xF4i ch\xE1u."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Nh\u1EDD ng\u01B0\u1EDDi b\u1EDD \u0110\xF4ng ra \u0111\u1EE1 th\xF9ng c\xE1"
+    requiredFlags:
+    - sq_fish_start
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "C\xF4 \u01A1i, b\xE1c L\u1ED9c b\xEAn b\u1EDD T\xE2y c\xF3 m\u1ED9t th\xF9ng c\xE1 t\u01B0\u01A1i, m\xE0 m\u1ED9t m\xECnh b\xE1c \u1EA5y ch\u1EC9 khi\xEAng \u0111\u01B0\u1EE3c n\u1EEDa s\xF4ng."
+    - speaker: {fileID: 0}
+      speakerName: "C\xF4 M\u1EADn"
+      expression: 0
+      text: "Th\u1EB1ng L\u1ED9c \xE0? M\u1EA5y n\u0103m r\u1ED3i t\xF4i ch\u01B0a th\u1EA5y m\u1EB7t n\xF3. C\u0169ng m\u1EA5y n\u0103m r\u1ED3i qu\u1EA7y n\xE0y ch\u01B0a c\xF3 con c\xE1 n\xE0o."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>C\xF4 b\xE1n rau nh\xECn t\u1EA5m b\u1EA3ng <i>C\xE1 s\xF4ng</i> \u0111\xE3 b\u1EA1c m\xE0u, r\u1ED3i nh\xECn xu\u1ED1ng \u0111\xF4i d\xE9p c\u1EE7a m\xECnh.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "C\xF4 M\u1EADn"
+      expression: 0
+      text: "N\u01B0\u1EDBc ch\u1ED7 c\u1EA1n t\u1EDBi \u0111\xE2u? \u0110\u1EA7u g\u1ED1i \xE0. \u0110\u01B0\u1EE3c. B\u1EA3o n\xF3 v\xE1c ra \u0111i."
+    flagsToSet:
+    - sq_fish_delivered
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t qu\u1EA7y ch\u1EE3 g\u1EA7n nh\u01B0 tr\u1ED1ng. T\u1EA5m b\u1EA3ng g\u1ED7 ghi <i>C\xE1 s\xF4ng</i> \u0111\xE3 b\u1EA1c m\xE0u. C\xF4 b\xE1n rau ng\u1ED3i m\u1ED9t m\xECnh sau m\u1EA5y m\u1EDB c\u1EA3i.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_MoonTree
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "\u0110\u1EB7t ba c\xE1nh hoa (k\u1EBFt th\xFAc)"
+    requiredFlags:
+    - planted:forest_kindness
+    forbiddenFlags: []
+    requiredItems:
+    - item: {fileID: 11400000, guid: e25c6f8b72eaeed42b1a1ef185f1c3d1, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: 43c317008afd71e4e8963a6082f11ad8, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: c2685ce718884f942bd180f711160dcc, type: 2}
+      amount: 1
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Elowen \u0111\u1EB7t ba c\xE1nh hoa v\xE0o g\u1ED1c c\xE2y: Hy V\u1ECDng, G\u1EAFn K\u1EBFt, S\u1EBB Chia.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t nh\u1ECBp tim. R\u1ED3i m\u1ED9t nh\u1ECBp n\u1EEFa. \xC1nh s\xE1ng ch\u1EA3y t\u1EEB r\u1EC5 l\xEAn th\xE2n, t\u1EEB th\xE2n l\xEAn c\xE0nh, r\u1ED3i b\u1EEBng n\u1EDF th\xE0nh m\u1ED9t t\xE1n l\xE1 s\xE1ng nh\u01B0 tr\u0103ng r\u1EB1m.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\xC1nh s\xE1ng lan kh\u1EAFp thung l\u0169ng. Hoa Moonpetal \u0111\u1ED3ng lo\u1EA1t n\u1EDF d\u1ECDc \u0111\u01B0\u1EDDng l\xE0ng, d\u1ECDc hai b\u1EDD s\xF4ng, k\xEDn c\u1EA3 l\u1ED1i m\xF2n trong r\u1EEBng. D\xF2ng s\xF4ng trong tr\u1EDF l\u1EA1i.</i>"
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>Tr\xEAn nh\u1EEFng c\xE0nh cao nh\u1EA5t, c\xE2y k\u1EBFt m\u1ED9t ch\xF9m h\u1EA1t gi\u1ED1ng m\u1EDBi, s\xE1ng l\u1EA5p l\xE1nh.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "M\u1EB9 t\u1EC9nh r\u1ED3i."
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "M\xECnh ph\u1EA3i v\u1EC1 v\u1EDBi m\u1EB9. Nh\u01B0ng m\xECnh s\u1EBD \u1EDF \u0111\xE2y, trong t\u1EEBng b\xF4ng hoa, m\u1ED7i m\xF9a xu\xE2n."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 4
+      text: "B\xF4ng..."
+    - speaker: {fileID: 0}
+      speakerName: "B\xF4ng"
+      expression: 0
+      text: "C\u1EA3m \u01A1n c\u1EADu. V\xEC \u0111\xE3 kh\xF4ng tr\u1ED3ng hoa m\u1ED9t m\xECnh."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>\u0110\u1ED1m s\xE1ng nh\u1ECF bay l\xEAn, ch\u1EADm r\xE3i nh\u01B0 b\xF4ng b\u1ED3 c\xF4ng anh, r\u1ED3i tan v\xE0o t\xE1n l\xE1.</i>"
+    flagsToSet:
+    - tree_revived
+    itemsToTake:
+    - item: {fileID: 11400000, guid: e25c6f8b72eaeed42b1a1ef185f1c3d1, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: 43c317008afd71e4e8963a6082f11ad8, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: c2685ce718884f942bd180f711160dcc, type: 2}
+      amount: 1
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Tr\u01B0\u1EDBc khi hoa c\u1ED5 n\u1EDF"
+    requiredFlags:
+    - q3_murals
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>C\xE2y \xC1nh Tr\u0103ng. Th\xE2n c\xE2y x\xE1m b\u1EA1c, c\xE0nh kh\xF4 tr\u01A1 tr\u1EE5i, nh\u01B0ng s\xE2u b\xEAn trong h\xECnh nh\u01B0 v\u1EABn c\xF2n h\u01A1i \u1EA5m.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>M\u1ED9t c\xE1i c\xE2y kh\u1ED5ng l\u1ED3 \u0111\xE3 ch\u1EBFt kh\xF4. R\u1EC5 c\xE2y to nh\u01B0 nh\u1EEFng b\u1EE9c t\u01B0\u1EDDng.</i>"
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}

@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9efb7fff128d344e9bc04c273e6f9a8, type: 3}
+  m_Name: Dialogue_Knitter
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  variants:
+  - note: "Sau khi l\xE0m l\xE0nh"
+    requiredFlags:
+    - q2_reconciled
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "Hai th\u1EB1ng b\xE9 \u1EA5y c\u01B0\u1EDDi to qu\xE1, gi\xE0 ng\u1ED3i \u0111\xE2y c\u0169ng nghe th\u1EA5y."
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "Ng\xE0y x\u01B0a c\u0169ng v\u1EADy \u0111\u1EA5y, ch\xE1u \u1EA1. L\u1EC5 Trao H\u1EA1t n\u0103m n\xE0o ch\xFAng n\xF3 c\u0169ng c\u01B0\u1EDDi to nh\u1EA5t."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "\u0110\xE3 k\u1EC3 chuy\u1EC7n"
+    requiredFlags:
+    - q2_heard_story
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "Mu\u1ED1n h\u1ECD l\xE0m l\xE0nh th\xEC \u0111\u1EEBng n\xF3i v\u1EDBi h\u1ECD. H\xE3y gi\xFAp nh\u1EEFng ng\u01B0\u1EDDi quanh h\u1ECD. C\xF2n hai n\u1EEDa c\xE1i \u0111\xE8n \u1EA5y, gi\xE0 \u0111o\xE1n ch\u01B0a \u0111\u1EE9a n\xE0o n\u1EE1 v\u1EE9t \u0111\xE2u."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: "Nh\u1EADn ra n\xE9t ch\u1EEF tr\xEAn l\xE1 th\u01B0 kh\xF4ng t\xEAn, k\u1EC3 chuy\u1EC7n c\u0169"
+    requiredFlags:
+    - q2_met_both
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "C\u1EE5 \u01A1i, c\u1EE5 c\xF3 bi\u1EBFt l\xE1 th\u01B0 n\xE0y b\xE0 ch\xE1u vi\u1EBFt cho ai kh\xF4ng \u1EA1? Ngo\xE0i phong b\xEC \u0111\u1EC3 tr\u1ED1ng."
+    - speaker: {fileID: 0}
+      speakerName: 
+      expression: 0
+      text: "<i>C\u1EE5 Nh\xE0n \u0111\u1EB7t que \u0111an xu\u1ED1ng, c\u1EA7m l\xE1 th\u01B0 \u0111\u01B0a ra ch\u1ED7 s\xE1ng.</i>"
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "Ch\u1EEF b\xE0 ch\xE1u. \u0110\u1EC3 tr\u1ED1ng l\xE0 v\xEC b\xE0 \u1EA5y kh\xF4ng bi\u1EBFt \u0111\u1EC1 t\xEAn \u0111\u1EE9a n\xE0o tr\u01B0\u1EDBc. \u0110\u1EC1 \u0111\u1EE9a n\xE0y tr\u01B0\u1EDBc th\xEC \u0111\u1EE9a kia d\u1ED7i."
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "Hai \xF4ng tr\u01B0\u1EDFng b\u1EDD \u0111\u1EA5y. B\u1EA1n t\u1EEB thu\u1EDF nh\u1ECF. Tr\u01B0\u1EDBc L\u1EC5 Trao H\u1EA1t c\u1EA3 th\xE1ng, hai \u0111\u1EE9a l\u1EA1i ng\u1ED3i tr\xEAn c\u1EA7u l\xE0m m\u1ED9t chi\u1EBFc \u0111\xE8n l\u1ED3ng th\u1EADt l\u1EDBn. \u0110\u1EE9a b\u1EDD \u0110\xF4ng lo khung g\u1ED7, \u0111\u1EE9a b\u1EDD T\xE2y lo d\xE2y bu\u1ED9c."
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "N\u0103m b\xE0 ch\xE1u \u0111\u1ED5 b\u1EC7nh, l\u1EC5 b\u1ECB ho\xE3n. C\xF9ng n\u0103m \u0111\xF3 b\xE3o qu\u1EADt s\u1EADp c\u1EA7u, \u0111\xE8n v\u1EE1 l\xE0m \u0111\xF4i. S\xE1ng h\xF4m sau hai \u0111\u1EE9a \u0111\u1EE9ng hai \u0111\u1EA7u c\u1EA7u c\xE3i nhau xem ai ph\u1EA3i s\u1EEDa, m\u1ED7i \u0111\u1EE9a bu\u1ED9t m\u1ED9t c\xE2u n\u1EB7ng l\u1EDDi."
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "C\u1EA3 hai \u0111\u1EC1u h\u1ED1i h\u1EADn. Nh\u01B0ng c\xE0ng \u0111\u1EC3 l\xE2u, c\xE2u xin l\u1ED7i c\xE0ng kh\xF3 n\xF3i."
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "L\xE1 n\xE0y ch\xE1u c\u1EE9 gi\u1EEF. Bao gi\u1EDD hai \u0111\u1EE9a ch\u1ECBu \u0111\u1EE9ng nh\xECn nhau th\xEC h\u1EB5ng m\u1EDF."
+    - speaker: {fileID: 11400000, guid: 20535c33b01a26c4b8ec40b13cfc2e62, type: 2}
+      speakerName: 
+      expression: 0
+      text: "Ch\xE1u kh\xF4ng b\u1EAFt h\u1ECD l\xE0m l\xE0nh \u0111\u01B0\u1EE3c... nh\u01B0ng quanh h\u1ECD c\xF3 nh\u1EEFng ng\u01B0\u1EDDi \u0111ang kh\u1ED5 v\xEC c\xE2y c\u1EA7u."
+    flagsToSet:
+    - q2_heard_story
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
+  - note: 
+    requiredFlags: []
+    forbiddenFlags: []
+    requiredItems: []
+    lines:
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "L\xE2u l\u1EAFm r\u1ED3i m\u1EDBi c\xF3 ng\u01B0\u1EDDi l\u1EA1 gh\xE9 hi\xEAn nh\xE0 gi\xE0."
+    - speaker: {fileID: 0}
+      speakerName: "C\u1EE5 Nh\xE0n"
+      expression: 0
+      text: "Chuy\u1EC7n c\xE2y c\u1EA7u th\xEC ch\xE1u h\u1ECFi hai \xF4ng tr\u01B0\u1EDFng b\u1EDD tr\u01B0\u1EDBc \u0111\xE3, m\u1ED7i b\u1EDD m\u1ED9t \xF4ng."
+    flagsToSet: []
+    itemsToTake: []
+    itemsToGive: []
+    choices: []
+    chooser: {fileID: 0}
